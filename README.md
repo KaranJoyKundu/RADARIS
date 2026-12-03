@@ -1,6 +1,15 @@
 # RADARIS
 ### Motion-Aware Ultrasonic Radar & Monitoring System
 
+
+<p align="center">
+  <img src="assets/dashboard-screenshot.png" alt="RADARIS desktop dashboard" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/prototype-photo.webp" alt="RADARIS physical prototype" width="62%">
+</p>
+
 RADARIS is an Arduino-based 180° ultrasonic scanning demonstrator with an OLED interface, configurable proximity alerts, motion-aware response, and a USB-connected Python desktop dashboard.
 
 > **Project status:** Prototype / educational demonstrator. The included source is based on the supplied V4 firmware and desktop application. Range accuracy, continuous serial stability, angle repeatability, and alert transitions should be validated under controlled conditions before being described as measured performance.
@@ -43,9 +52,6 @@ RADARIS/
 The pin map is documented in [`docs/WIRING.md`](docs/WIRING.md) and shown in the image below.
 
 ![Arduino Uno wiring map](assets/arduino-uno-wiring-map.png)
-
-### Prototype
-![Physical RADARIS prototype](assets/prototype-photo.webp)
 
 ## Run the desktop app (Windows)
 Use Python 3.10+ recommended.
