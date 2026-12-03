@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as software."
+title: "RADARIS: Motion-Aware Ultrasonic Radar & Monitoring System"
+type: software
+authors:
+  - family-names: Kundu
+    given-names: Karan Joy
+date-released: 2026-12-03
