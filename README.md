@@ -1,10 +1,10 @@
+<!-- RADARIS dashboard showcase -->
+<p align="center">
+  <img src="assets/dashboard-screenshot.png" alt="RADARIS live desktop dashboard showing radar sweep, distance readings, and history graph" width="100%">
+</p>
+
 # RADARIS
 ### Motion-Aware Ultrasonic Radar & Monitoring System
-
-
-<p align="center">
-  <img src="assets/dashboard-screenshot.png" alt="RADARIS desktop dashboard" width="100%">
-</p>
 
 <p align="center">
   <img src="assets/prototype-photo.webp" alt="RADARIS physical prototype" width="62%">
@@ -41,6 +41,7 @@ RADARIS/
 │   ├── VALIDATION.md
 │   └── BOM.md
 ├── assets/
+│   ├── dashboard-screenshot.png
 │   ├── arduino-uno-wiring-map.png
 │   └── prototype-photo.webp
 ├── requirements.txt
